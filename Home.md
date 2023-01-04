@@ -38,7 +38,7 @@ Welcome to the volvo wiki!
 
 ## 刹车片
 后刹车片：
-OE Number 30671574
+OE Number 30671574  31445796（貌似智驭）
 替换
 [BOSCH ® 0 986 494 248](https://spareto.com/products/bosch-brake-pad-set-disc-brake/0-986-494-248)
 Trade Numbers: 05P1474, 24496
