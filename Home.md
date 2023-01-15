@@ -60,7 +60,8 @@ OE Number  31445985 ??? 31445987 ？？？
 TRW天合前刹车片GDB1821适用沃尔沃XC60 2.0T 2.5T 3.0  ¥544券后¥539
 
 ## 火花塞 5只 博世 fr7ni33 bosch
+ Spark plug OE number ：7G9N12405AA
  Gap Size  0.7
- Thread Diameter  14 
- Manufacturer Heat Range 7 
- Hex Size 16 
+ Thread Diameter  14
+ Manufacturer Heat Range 7
+ Hex Size 16
